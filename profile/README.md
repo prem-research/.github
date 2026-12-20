@@ -34,7 +34,7 @@ We believe that research in AI — especially research that touches sensitive da
   <a href="https://prem.io">Website</a> ·
   <a href="https://github.com/premAI-io">Prem AI on GitHub</a> ·
   <a href="https://x.com/premai_io">X</a> ·
-  <a href="mailto:hello@premai.io">Email</a>
+  <a href="mailto:support@premai.io">Email</a>
 </p>
 
 <p align="center">
